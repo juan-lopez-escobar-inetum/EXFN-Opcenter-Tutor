@@ -1,0 +1,11 @@
+{
+  "language": "spanish",
+  "outputStyle": "Concise",
+  "permissions": {
+    "allow": [
+      "Read(./**)",
+      "Grep",
+      "Glob"
+    ]
+  }
+}
