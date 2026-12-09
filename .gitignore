@@ -1,0 +1,20 @@
+# Material de Siemens (transcripciones y manuales): no se versiona, solo los LEEME
+docs/**
+!docs/**/
+!docs/**/LEEME.md
+
+# Generado por setup\instalar.bat a partir de setup\claude
+.claude/
+
+# Secretos
+.env
+*.pfx
+*.key
+
+# Office, sistema y temporales
+~$*
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
+.DS_Store
